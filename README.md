@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1206,100:ff7a1a&height=160&section=header&text=Higor%20Souza&fontSize=52&fontColor=ffffff&desc=Founder%20da%20Rockety%20—%20Software%20House%20%26%20SaaS%20Factory&descSize=17&descColor=ffd9b0&animation=fadeIn" width="100%"/>
+# 🚀 Higor Souza
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FF7A1A&center=true&vCenter=true&width=640&lines=Sistemas+sob+medida;Sites+e+aplicativos;Produtos+SaaS+pr%C3%B3prios;Criador+do+Kronos+%E2%80%94+sua+IA+pr%C3%B3pria)](https://github.com/rocketynet)
+## Founder da **Rockety** — Software House & SaaS Factory
+
+**Sistemas sob medida · Sites e aplicativos · Produtos SaaS próprios · Criador do Kronos**
 
 Sistemas sob medida, sites, aplicativos e produtos digitais próprios — de João Monlevade/MG para todo o Brasil.
 
