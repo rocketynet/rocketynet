@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Higor Souza — Founder da Rockety"/>
+<img src="capa.svg" width="100%" alt="Higor Souza — Founder da Rockety"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FF7A1A&center=true&vCenter=true&width=640&lines=Sistemas+sob+medida;Sites+e+aplicativos;Produtos+SaaS+pr%C3%B3prios;Criador+do+Kronos+%E2%80%94+sua+IA+pr%C3%B3pria" width="640" alt="Sistemas sob medida, sites e aplicativos, produtos SaaS próprios, criador do Kronos"/>
 
